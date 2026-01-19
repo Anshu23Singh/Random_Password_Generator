@@ -1,0 +1,112 @@
+
+body{
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea, #975ad3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace;
+
+}
+
+.container{
+    background-color: rgb(252, 167, 181);
+    height: 12rem;
+    width: 50%;
+    border-radius:0.8rem ;
+    padding: 1rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+
+}
+
+.input{
+    height: 2rem;
+    width: 90%;
+    padding: 0.4rem;
+    border: 2px solid black;
+    border-radius: 0.8rem;
+    background-color: transparent;
+    display: flex;
+    justify-content:space-between;
+    align-items:center;
+
+}
+
+#input{
+    width: 100%;
+    border:none;
+    background-color: transparent;
+    outline: none;
+    font-size: 1.2rem;
+    letter-spacing: 5px;
+    
+}
+
+input::placeholder{
+    letter-spacing: 0;
+}
+
+
+.fa-copy{
+    color: grey;
+    cursor: pointer;
+    opacity: 0.7;
+}
+.fa-copy:hover{
+    color: grey;
+    cursor: pointer;
+    opacity: 1.5;
+}
+
+
+.btn{
+    height: 2.5rem;
+    width: 8rem;
+    cursor: pointer;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    margin-top: 1rem;
+    font-size: 1.2rem;
+}
+
+.btn:hover{
+    background-color: green;
+    
+}
+
+.btn:active{
+    transform:scale(90%)
+}
+
+.copy-container{
+    position: fixed;
+    background-color:lightgreen;
+    width: 20rem;
+    height: 3.5rem;
+    right: 40%;
+    bottom: 50px;
+    border-radius: 1rem;
+    font-weight: 600;
+    box-shadow: 0 0.8rem 1rem grey;
+    font-size: 1.2rem;
+    display: none;
+   
+}   
+
+.copy{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+
+
+
+
+
+
+
+
